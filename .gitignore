@@ -2,3 +2,5 @@ node_modules/
 .claude/
 *.log
 *.zip
+telegram.config.json
+.notify-state.json
